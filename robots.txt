@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shaktiswaroopbusiness.github.io/sitemap.xml
